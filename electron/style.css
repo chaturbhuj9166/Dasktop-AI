@@ -1,0 +1,62 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+body {
+  background: transparent;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 10px;
+  overflow: hidden;
+  height: 100vh;
+  
+  /* Ye line window ko draggable banati hai */
+  -webkit-app-region: drag; 
+}
+
+.container {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 40px;          /* Blackbox icon ke neeche laane ke liye margin badhayein */
+}
+
+.input-box, .response {
+  /* Ye line click aur typing ke liye zaruri hai */
+  -webkit-app-region: no-drag; 
+}
+/* Input Box aur Response Box ki styling wahi rahegi... */
+.input-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 10px;
+  border-radius: 16px;
+  background: rgba(17, 24, 39, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.response {
+  background: rgba(17, 24, 39, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 16px;
+  border-radius: 16px;
+  color: #e2e8f0;
+  font-size: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  /* max-height: 400px; */ /* यूजर के अनुरोध पर हटाया गया ताकि पूरा जवाब दिख सके */
+  padding-bottom: 15px; /* नीचे से 15px की पैडिंग */
+    max-height: 250px;   /* zaruri */
+  overflow-y: auto;    /* zaruri */
+}
+
+/* ... baki sab same rakhein ... */
+.response::-webkit-scrollbar { width: 6px; }
+.response::-webkit-scrollbar
+.response::-webkit-scrollbar-thumb { background-color: #6366f1; border-radius: 10px; }
+input { flex: 1; border: none; outline: none; background: transparent; color: white; font-size: 16px; }
+.search-icon { width: 20px; height: 20px; color: #64748b; flex-shrink: 0; }
+.loader { width: 18px; height: 18px; border: 2px solid rgba(255, 255, 255, 0.1); border-top: 2px solid #6366f1; border-radius: 50%; animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.hidden { display: none !important; }

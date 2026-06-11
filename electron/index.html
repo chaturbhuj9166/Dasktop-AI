@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prem AI Launcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="input-box">
+      <svg class="search-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.5 6.5 0 1 0 14 15.5l.27.28v.79L20 21.5L21.5 20zM10 15a5 5 0 1 1 0-10a5 5 0 0 1 0 10z"/></svg>
+      <input id="prompt" type="text" placeholder="Ask Prem..." autofocus>
+      <div id="loader" class="loader hidden"></div>
+    </div>
+    <div id="response" class="response hidden">
+      <div id="responseText"></div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

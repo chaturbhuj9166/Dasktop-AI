@@ -1,0 +1,21 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+ "scripts": {
+  "start": "node index.js",
+  "electron": "electron ../electron/main.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "electron": "^42.4.0",
+    "express": "^5.2.1",
+    "ollama": "^0.6.3",
+    "windows-shortcuts": "^0.1.6"
+  }
+}
